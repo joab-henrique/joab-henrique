@@ -21,6 +21,13 @@
 - ⚙️ Estudando arquitetura de software, cloud e conteinerização
 - 🧩 Base sólida em Python, Java e C++
 
+### 🧭 Experiência & Atuação
+
+- 🤖 **RobôCIn** — equipe de robótica da UFPE, com participações na RoboCup e RCX (RoboCore Experience)
+- 🧠 **SEAL** — Liga Acadêmica de Engenharia de Software da UFPE, no eixo de Arquitetura e Design de Software
+- 🎓 **PET-Informática** — voluntário na OPEI (Olimpíada Pernambucana de Informática)
+- 👨‍🏫 **Monitoria de Introdução à Programação (CIn-UFPE)** — Monitor-Chefe por dois períodos, hoje conselheiro da equipe
+
 ### 🛠️ Tech Stack
 
 <p align="center">
@@ -38,6 +45,7 @@
 
 - 🎮 **[Arraya](https://www.arraya.com.br)** — plataforma gamificada para ensino de programação (Python, C++, Java, JS)
 - 🎬 **V-L-Filmes** — busca e organização de filmes (Angular/TypeScript)
+- 🎨 **Tickra** — projeto front-end (SCSS)
 - ⚖️ **JuMP-CNJ** — mineração de processos judiciais (UFPE + CNJ)
 
 ### 📊 GitHub Stats
