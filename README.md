@@ -25,7 +25,7 @@
 
 - 🎓 Estudante de Ciência da Computação no **CIn-UFPE**
 - ⚖️ Engenheiro de software e pesquisador no **V-Lab UFPE**, no **JuMP** (UFPE + CNJ), com **mais de 40 funcionalidades** entregues
-- 🔐 Estágio em Segurança da Informação no **Grupo Cornélio Brennand**, onde sou o **único desenvolvedor do SGSI**
+- 🔐 Estágio em Segurança da Informação no **Grupo Cornélio Brennand**, onde **desenvolvo o SGSI**
 - 🎮 **Criei o Arraya** (ex-CIntroduza), plataforma gamificada para ensino de programação
 - 👨‍🏫 Fui monitor-chefe de Introdução à Programação: **cerca de 150 monitores** e **mais de 650 alunos**
 - ⚙️ Estudando arquitetura de software, cloud e conteinerização
