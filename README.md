@@ -55,8 +55,8 @@
 
 ### 📌 Projetos em destaque
 
-- 🎮 **[Arraya](https://www.arraya.com.br)**: plataforma gamificada para ensino de programação (Python, C++, Java, JS)
 - ⚖️ **JuMP-CNJ**: mineração de processos judiciais (UFPE + CNJ)
+- 🎮 **[Arraya](https://www.arraya.com.br)**: plataforma gamificada para ensino de programação (Python, C++, Java, JS)
 - 🎬 **[V-L-Filmes](https://github.com/joab-henrique/V-L-Filmes)**: busca e organização de filmes (Angular/TypeScript)
 - ✅ **[Tickra](https://github.com/joab-henrique/Tickra)**: aplicação de tarefas
 - ✊🏿 **[Vibe Hack Black](https://github.com/joab-henrique/vibe-hack-black)**: hackathon da SEAL no Mês da Consciência Negra
